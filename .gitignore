@@ -5,3 +5,6 @@ public.crt
 private.key
 client.crt
 client.key
+.code-review-graph/
+graphify-out/
+*.log
